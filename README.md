@@ -6,7 +6,11 @@ This plugin introduces the **Multiple Manual Trigger** node, which has no instan
 
 Additionally, it adds robust testing capabilities by allowing you to define mock output payloads (JSON or custom key-value pairs) directly inside the trigger node.
 
+> [!TIP]
+> **Companion Node**: To programmatically automate, orchestrate, or trigger these manual nodes from other workflows (or the same workflow), install and use the companion node [n8n-nodes-workflow-triggers](https://github.com/DanEvenSegler/n8n-nodes-workflow-triggers).
+
 ---
+
 
 ## Key Features
 
